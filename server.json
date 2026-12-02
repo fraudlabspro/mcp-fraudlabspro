@@ -25,5 +25,19 @@
         }
       ]
     }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.fraudlabspro.com/",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "Your FraudLabs Pro API key.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
   ]
 }
